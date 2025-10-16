@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 function App() {
  const [message, setMessage] = useState("Loading...");
  useEffect(() => {
- fetch("http://localhost:8080/api/hello")
+ fetch("https://y3-mern-render.onrender.com/api/hello")
  .then((res) => {
  if (!res.ok) throw new Error("Network response was not ok");
  return res.json();
